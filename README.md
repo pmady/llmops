@@ -336,6 +336,7 @@
 | [Evidently](https://github.com/evidentlyai/evidently) | ML and LLM observability framework | ![Stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=flat-square) |
 | [DeepEval](https://github.com/confident-ai/deepeval) | LLM evaluation framework | ![Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat-square) |
 | [PostHog](https://github.com/PostHog/posthog) | Product analytics and feature flags | ![Stars](https://img.shields.io/github/stars/PostHog/posthog?style=flat-square) |
+| [OpenSpans](https://github.com/openspans/openspans) | Open-source router for AI agent traces: delivers OpenTelemetry spans to Langfuse, Braintrust, Datadog, S3 and more, with per-destination sampling and PII redaction | ![Stars](https://img.shields.io/github/stars/openspans/openspans?style=flat-square) |
 
 ---
 
