@@ -385,6 +385,7 @@
 | [Continue](https://github.com/continuedev/continue) | Open-source AI code assistant | ![Stars](https://img.shields.io/github/stars/continuedev/continue?style=flat-square) |
 | [Cody](https://sourcegraph.com/cody) | AI coding assistant | N/A |
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant | ![Stars](https://img.shields.io/github/stars/TabbyML/tabby?style=flat-square) |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - |
 
 ### Notebooks & Workspaces
 
