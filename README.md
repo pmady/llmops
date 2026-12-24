@@ -174,6 +174,7 @@
 | [GPUStack](https://github.com/gpustack/gpustack) | Manage GPU clusters for LLM inference | ![Stars](https://img.shields.io/github/stars/gpustack/gpustack?style=flat-square) |
 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Operating LLMs in production | ![Stars](https://img.shields.io/github/stars/bentoml/OpenLLM?style=flat-square) |
 | [Ray Serve](https://github.com/ray-project/ray) | Scalable model serving with Ray | ![Stars](https://img.shields.io/github/stars/ray-project/ray?style=flat-square) |
+| [Apidly Cloud](https://apidly.com/?utm_source=github.com&utm_medium=directory&utm_campaign=dir_2612) | Managed GPU servers for AI, billed by the second from prepaid credit | N/A |
 
 ### Model Serving Frameworks
 
