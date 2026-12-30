@@ -253,6 +253,7 @@
 | [Helicone](https://github.com/Helicone/helicone) | Request logging, analytics, and cost tracking for LLM/agent traffic | ![Stars](https://img.shields.io/github/stars/Helicone/helicone?style=flat-square) |
 | [Langfuse](https://github.com/langfuse/langfuse) | Open-source tracing and evaluation platform for LLM/agent applications | ![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square) |
 | [LangSmith](https://www.langchain.com/langsmith) | Agent tracing, test runs, and debugging for LangChain ecosystems | N/A |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | Compare recorded model steps across two n8n missions to locate changes in reported usage | ![GitHub stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=flat-square) |
 | [Noveum Trace](https://github.com/Noveum/noveum-trace) | Python tracing SDK for LLM apps and multi-agent systems, with LangChain, LangGraph, LiveKit and Pipecat integrations | ![Stars](https://img.shields.io/github/stars/Noveum/noveum-trace?style=flat-square) |
 
 ---
