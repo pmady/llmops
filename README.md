@@ -353,6 +353,7 @@
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit for LLM interactions | ![Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=flat-square) |
 | [Rebuff](https://github.com/protectai/rebuff) | Prompt injection detection | ![Stars](https://img.shields.io/github/stars/protectai/rebuff?style=flat-square) |
 | [LangKit](https://github.com/whylabs/langkit) | LLM monitoring toolkit | ![Stars](https://img.shields.io/github/stars/whylabs/langkit?style=flat-square) |
+| [Rook](https://github.com/LambdaTest/rook) | Proprietary CLI that scans AI agent settings, MCP definitions and skills, and runs adversarial tests against the live agent | ![Stars](https://img.shields.io/github/stars/LambdaTest/rook?style=flat-square) |
 
 ---
 
