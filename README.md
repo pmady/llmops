@@ -254,6 +254,7 @@
 | [Langfuse](https://github.com/langfuse/langfuse) | Open-source tracing and evaluation platform for LLM/agent applications | ![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square) |
 | [LangSmith](https://www.langchain.com/langsmith) | Agent tracing, test runs, and debugging for LangChain ecosystems | N/A |
 | [Noveum Trace](https://github.com/Noveum/noveum-trace) | Python tracing SDK for LLM apps and multi-agent systems, with LangChain, LangGraph, LiveKit and Pipecat integrations | ![Stars](https://img.shields.io/github/stars/Noveum/noveum-trace?style=flat-square) |
+| [Zespan](https://zespan.com) | Hosted platform that finds failed and wrong AI agent runs, shows the step and likely reason, and suggests a fix to review | N/A |
 
 ---
 
